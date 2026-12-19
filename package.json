@@ -38,13 +38,13 @@
     "vitest": "^5.0.2"
   },
   "dependencies": {
-    "@aws-cdk/assert": "^2.68.0",
     "@aws-sdk/client-s3": "^3.1190.0",
     "@aws-sdk/client-sqs": "^3.1190.0",
     "aws-cdk-lib": "^2.277.0",
     "config": "^5.0.1",
     "constructs": "^10.8.1",
     "mailparser": "^3.15.5",
-    "source-map-support": "^0.5.21"
+    "source-map-support": "^0.5.21",
+    "yaml": "^2.9.1"
   }
 }
